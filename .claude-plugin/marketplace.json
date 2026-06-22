@@ -1,0 +1,13 @@
+{
+  "name": "video-cut-marketplace",
+  "description": "Marketplace hosting the video-cut skill for Claude Code",
+  "owner": {
+    "name": "juffaz"
+  },
+  "plugins": [
+    {
+      "name": "video-cut",
+      "source": "./"
+    }
+  ]
+}

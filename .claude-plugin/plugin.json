@@ -1,0 +1,11 @@
+{
+  "name": "video-cut",
+  "description": "Download a video from a URL (YouTube, VK, Yandex.Video, etc. via yt-dlp) and cut a time range with ffmpeg. Fetches only the requested range via --download-sections instead of the whole file.",
+  "version": "1.0.0",
+  "author": {
+    "name": "juffaz"
+  },
+  "homepage": "https://github.com/juffaz/skill-video-cut",
+  "repository": "https://github.com/juffaz/skill-video-cut",
+  "license": "MIT"
+}
